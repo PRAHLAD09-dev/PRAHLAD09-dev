@@ -1,125 +1,77 @@
-```md
+<p align="center">
+  <img src="./banner.png" alt="Prahlad Bhakat Banner"/>
+</p>
+
 <div align="center">
 
 # 👋 Hi, I'm Prahlad Bhakat
 
-### 🚀 Full Stack Java Developer | AI Enthusiast | Final Year CSE Student
+###  Full Stack Java Developer | AI Enthusiast | Final Year CSE Student
 
-Building scalable **Full Stack Web Applications** using **Java, Spring Boot, React, PostgreSQL, and AI**.
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Spring+Boot+%7C+React+Developer;Building+AI-Powered+Applications;Always+Learning+Something+New+%F0%9F%9A%80" />
+Building scalable web applications using **Java, Spring Boot, React, PostgreSQL & AI**.
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=PRAHLAD09-dev&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/PRAHLAD09-dev?style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/github/stars/PRAHLAD09-dev?style=for-the-badge&logo=github" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Spring+Boot+%7C+React;Building+AI-Powered+Applications;Always+Learning+New+Technologies"/>
 </p>
+
+<p align="center">
+<a href="mailto:prahladbhakat05@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/prahlad-bhakat"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/PRAHLAD09-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=PRAHLAD09-dev&label=Profile+Views&style=for-the-badge&color=blue"/>
 
 </div>
 
 ---
 
-# 💫 About Me
+# 👨‍💻 About Me
 
-🎓 Final Year B.Tech Computer Science Student
-
-💻 Passionate about **Backend Development** and **Modern Full Stack Applications**
-
-🤖 Currently building **AI-powered real-world projects** using Spring Boot and React.
-
-🌱 Exploring scalable backend architecture, authentication systems, cloud integrations, and intelligent web applications.
-
-🎯 Goal: Become a **Software Development Engineer (SDE)** and build products that solve real-world problems.
+- 🎓 Final Year B.Tech Computer Science Student
+- 💻 Full Stack Java Developer
+- 🚀 Passionate about Full Stack Development & Scalable Backend Systems
+- 🤖 Building AI-powered applications using Spring Boot & React
+- 🌱 Currently learning System Design, Docker & Cloud Deployment
+- 🎯 Seeking Full Stack / Backend Software Engineer opportunities
 
 ---
 
-# 🌐 Connect With Me
+# ⚡ Tech Stack
 
-<p align="left">
-
-<a href="mailto:prahladbhakat05@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/prahlad-bhakat">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/PRAHLAD09-dev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 💻 Tech Stack
-
-## 👨‍💻 Languages
+### Languages
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css"/>
-
 </p>
 
----
-
-## ⚙️ Backend
+### Backend
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=spring,maven"/>
-
 </p>
 
-- Spring Boot
-- Spring Security
-- Spring Data JPA
-- Hibernate
-- REST APIs
-- JWT Authentication
-- OAuth2 Authentication
+**Spring Boot • Spring Security • Spring Data JPA • Hibernate • REST APIs • JWT • OAuth2**
 
----
-
-## 🎨 Frontend
+### Frontend
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind"/>
-
 </p>
 
----
-
-## 🗄 Database
+### Database
 
 <p>
-
 <img src="https://skillicons.dev/icons?i=mysql,postgres"/>
-
 </p>
 
----
-
-## ☁ Cloud & AI
-
-- Google Gemini AI
-- Cloudinary
-- Brevo Email API
-- Docker
-- Swagger / OpenAPI
-
----
-
-## 🛠 Tools
+### Tools & Cloud
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman"/>
-
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman"/>
 </p>
+
+**Cloudinary • Gemini AI • Swagger • Docker • Brevo**
 
 ---
 
@@ -127,287 +79,80 @@ Building scalable **Full Stack Web Applications** using **Java, Spring Boot, Rea
 
 ## 🤖 AI-Powered Multi-Role E-Commerce Platform
 
-A production-inspired Full Stack E-Commerce application featuring **AI-powered product generation**, secure authentication, multi-role access, cloud storage, and modern backend architecture.
+Production-inspired Full Stack E-Commerce application with:
 
-### Highlights
-
-- 🔐 JWT Authentication & Spring Security
-- 🌐 Google OAuth2 Login
+- 🔐 JWT Authentication & OAuth2
 - 🤖 Google Gemini AI Integration
-- ☁ Cloudinary Image Storage
-- 📧 Email OTP Verification
-- 🛒 User • Merchant • Admin Modules
-- ⭐ Reviews & Ratings
+- ☁️ Cloudinary Image Management
+- 👤 User • Merchant • Admin Modules
+- 🛒 Cart, Orders & Reviews
 - 🎯 Hero Banner Management
-- 📦 Order Management
 - 📄 Swagger Documentation
 - 🐳 Docker Support
 
-**Tech Stack**
-
-`Java` • `Spring Boot` • `React` • `PostgreSQL` • `JWT` • `Gemini AI` • `Cloudinary`
+🔗 **Repository:**  
+[AI-Powered Multi-Role E-Commerce Platform](https://github.com/PRAHLAD09-dev/springboot-react-ecommerce-project)
 
 ---
 
 ## 💼 AI-Powered Job Portal *(Coming Soon)*
 
-Currently building a modern AI-powered recruitment platform inspired by LinkedIn and Indeed.
-
-### Planned Features
+Currently building a production-ready recruitment platform featuring:
 
 - AI Resume Analysis
-- AI Resume Score
-- AI Cover Letter Generator
-- Resume Upload
-- Job Application Tracking
-- Recruiter Dashboard
-- Candidate Dashboard
-- Admin Panel
-- JWT Authentication
-- Google OAuth2
-
----
-```md
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PRAHLAD09-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=PRAHLAD09-dev&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRAHLAD09-dev&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-[![Prahlad's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=PRAHLAD09-dev&theme=tokyo-night&hide_border=true)](https://github.com/PRAHLAD09-dev)
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=PRAHLAD09-dev&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
-
----
-
-# 🎯 Current Focus
-
-I'm currently focused on building **production-inspired Full Stack applications** while strengthening my backend engineering skills.
-
-### 🚀 Currently Working On
-
-- 💼 AI-Powered Job Portal
-- ⚛️ Advanced React Development
-- ☕ Spring Security & OAuth2
-- 🤖 AI Integration using Google Gemini
-- 🐳 Docker & Cloud Deployment
-- 📚 System Design Fundamentals
-
----
-
-# 🌱 Currently Learning
-
-- Microservices Architecture
-- Redis Caching
-- Spring Cloud
-- Kafka Basics
-- CI/CD Pipelines
-- Kubernetes Fundamentals
-
----
-
-# 💪 Core Skills
-
-### Backend
-
-- Java
-- Spring Boot
-- Spring Security
-- Spring Data JPA
-- Hibernate
-- REST APIs
-- JWT Authentication
-- OAuth2
-
-### Frontend
-
-- React
-- Vite
-- Tailwind CSS
-- Axios
-- React Router
-
-### Database
-
-- PostgreSQL
-- MySQL
-
-### Cloud & Dev Tools
-
-- Git
-- GitHub
-- Docker
-- Cloudinary
-- Swagger
-- Postman
-
----
-
-# 🏅 Highlights
-
-- 🚀 Built production-inspired Full Stack applications
-- 🤖 Integrated AI using Google Gemini
-- 🔐 Implemented JWT & OAuth2 Authentication
-- ☁️ Worked with Cloudinary & Neon PostgreSQL
-- 📄 Created comprehensive project documentation
-- 🐳 Dockerized backend applications
-- 🌐 Developed RESTful APIs following best practices
-
----
-
-# 💡 Philosophy
-
-> *"Great software is built by continuously learning, solving real-world problems, and never being afraid to rebuild something better."*
-
----
-```md
-# 🚀 Featured Repositories
-
-## 🤖 AI-Powered Multi-Role E-Commerce Platform
-
-A production-inspired Full Stack E-Commerce platform built using **Spring Boot** and **React**, featuring AI-powered product generation, secure authentication, cloud integrations, and multi-role access.
-
-**Highlights**
-
-- 🔐 JWT Authentication & Spring Security
-- 🌐 Google OAuth2 Login
-- 🤖 Google Gemini AI Integration
-- ☁️ Cloudinary Image Management
-- 📧 Email OTP Verification
-- 👤 User • Merchant • Admin Modules
-- 🛒 Cart & Order Management
-- ⭐ Product Reviews & Ratings
-- 🎯 Hero Banner Management
-- 📄 Swagger Documentation
-- 🐳 Docker Support
-
-🔗 **Repository**
-
-https://github.com/PRAHLAD09-dev/springboot-react-ecommerce-project
-
----
-
-## 💼 AI-Powered Job Portal *(In Progress)*
-
-Currently building a modern recruitment platform inspired by LinkedIn and Indeed.
-
-### Planned Features
-
-- AI Resume Analysis
-- Resume Scoring
+- Resume Score
 - AI Cover Letter Generator
 - Resume Upload
 - Recruiter Dashboard
 - Candidate Dashboard
 - Job Tracking
-- Admin Panel
+- Spring Security & JWT
 
 ---
 
-# 📚 Other Projects
+# 📊 GitHub Analytics
 
-### Tourist Management System
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=PRAHLAD09-dev&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=PRAHLAD09-dev&theme=tokyonight&hide_border=true"/>
+</p>
 
-- RESTful APIs
-- CRUD Operations
-- Pagination & Filtering
-- Swagger Documentation
-
-### Food Order Management System
-
-- Spring Data JPA
-- Entity Relationships
-- Role-Based Modules
-- Exception Handling
-
-More projects are available in my repositories.
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRAHLAD09-dev&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-# 🌍 Open Source Journey
+# 📈 Contribution Graph
 
-I enjoy building practical applications that solve real-world problems while continuously improving my development skills.
-
-My GitHub primarily focuses on:
-
-- Java
-- Spring Boot
-- React
-- REST APIs
-- Database Design
-- Authentication Systems
-- AI Integration
-- Full Stack Development
-
-Every project is an opportunity to learn better architecture, cleaner code, and modern development practices.
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=PRAHLAD09-dev&theme=tokyo-night&hide_border=true)](https://github.com/PRAHLAD09-dev)
 
 ---
 
-# 💬 Fun Facts
+# 🌱 Currently Learning
 
-- ☕ Java is my primary programming language.
-- 🚀 I enjoy transforming ideas into real applications.
-- 🤖 I love integrating AI into traditional web applications.
-- 📖 Always exploring new technologies and best practices.
-- 💡 I believe consistency beats intensity.
+- Microservices
+- Docker & Deployment
+- Advanced Spring Security
+- CI/CD
+- System Design
 
 ---
 
 # 📫 Let's Connect
 
-<p align="left">
-
-<a href="mailto:prahlad05@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/prahlad-bhakat">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/PRAHLAD09-dev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
+- 📧 **Email:** prahladbhakat05@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/prahlad-bhakat
+- 💻 **GitHub:** https://github.com/PRAHLAD09-dev
 
 ---
 
 <div align="center">
 
-## 💙 Thanks for visiting my profile!
+### ⭐ Thanks for visiting my profile!
 
-⭐ If you find my projects interesting, consider giving them a star.
+**Building scalable applications, one commit at a time. **
 
-🚀 Always learning • Always building • Always improving
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:4F46E5,100:06B6D4&section=footer"/>
 
 </div>
-```
-
-
