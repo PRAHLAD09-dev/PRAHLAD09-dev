@@ -41,7 +41,7 @@ I enjoy learning by **building real systems, solving engineering problems, debug
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,ts"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,c,js,ts"/>
 </p>
 
 ### Backend
