@@ -1,48 +1,47 @@
 <p align="center">
-  <img src="./banner.png" alt="Prahlad Bhakat Banner"/>
+  <img src="./banner.png" alt="Prahlad Bhakat" width="100%"/>
 </p>
 
 <div align="center">
 
-# 👋 Hi, I'm Prahlad Bhakat
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Prahlad+Bhakat;Java+Backend+%7C+Spring+Boot+Developer;Full+Stack+Java+Developer;Building+Scalable+Microservices;AI-Powered+Application+Developer" alt="Typing Animation"/>
 
-###  Full Stack Java Developer | AI Enthusiast | Final Year CSE Student
+### Java • Spring Boot • Microservices • React • AI
 
-Building scalable web applications using **Java, Spring Boot, React, PostgreSQL & AI**.
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Spring+Boot+%7C+React;Building+AI-Powered+Applications;Always+Learning+New+Technologies"/>
+<p>
+  <a href="https://github.com/PRAHLAD09-dev">
+    <img src="https://img.shields.io/badge/GitHub-PRAHLAD09--dev-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/prahlad-bhakat">
+    <img src="https://img.shields.io/badge/LinkedIn-Prahlad%20Bhakat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:prahladbhakat05@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
-<p align="center">
-<a href="mailto:prahladbhakat05@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/prahlad-bhakat"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/PRAHLAD09-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=PRAHLAD09-dev&label=Profile+Views&style=for-the-badge&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=PRAHLAD09-dev&label=Profile%20Views&style=for-the-badge&color=0e75b6"/>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 Final Year B.Tech Computer Science Student
-- 💻 Full Stack Java Developer
-- 🚀 Passionate about Full Stack Development & Scalable Backend Systems
-- 🤖 Building AI-powered applications using Spring Boot & React
-- 🌱 Currently learning System Design, Docker & Cloud Deployment
-- 🎯 Seeking Full Stack / Backend Software Engineer opportunities
+I'm a **Java-focused Software Developer** interested in building scalable backend systems, distributed applications, and AI-powered products.
+
+My primary focus is **Java + Spring Boot**, with hands-on experience in REST APIs, Microservices, Spring Security, databases, event-driven systems, React, and AI integration.
+
+I enjoy learning by **building real systems, solving engineering problems, debugging failures, and understanding the trade-offs behind technical decisions.**
 
 ---
 
-# ⚡ Tech Stack
+## Tech Stack
 
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,ts"/>
 </p>
 
 ### Backend
@@ -51,7 +50,8 @@ Building scalable web applications using **Java, Spring Boot, React, PostgreSQL 
 <img src="https://skillicons.dev/icons?i=spring,maven"/>
 </p>
 
-**Spring Boot • Spring Security • Spring Data JPA • Hibernate • REST APIs • JWT • OAuth2**
+`Spring Boot` `Spring MVC` `Spring Security` `Spring Data JPA` `Hibernate`  
+`REST APIs` `JWT` `OAuth2` `Spring Cloud` `Microservices`
 
 ### Frontend
 
@@ -59,91 +59,170 @@ Building scalable web applications using **Java, Spring Boot, React, PostgreSQL 
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind"/>
 </p>
 
-### Database
+`React` `TypeScript` `JavaScript` `Vite` `Tailwind CSS`
+
+### Database & Messaging
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,kafka"/>
 </p>
+
+`PostgreSQL` `MySQL` `Redis` `Apache Kafka`
 
 ### Tools & Cloud
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman"/>
 </p>
 
-**Cloudinary • Gemini AI • Swagger • Docker • Brevo**
+`Docker` `Maven` `Swagger/OpenAPI` `Cloudinary` `Google Gemini` `Brevo`
 
 ---
 
-# 🚀 Featured Projects
+# Featured Projects
 
-## 🤖 AI-Powered Multi-Role E-Commerce Platform
+## AI-Powered Job Portal
 
-Production-inspired Full Stack E-Commerce application with:
+A production-ready AI recruitment platform built with **Java 21, Spring Boot, Spring Cloud, React, PostgreSQL, Apache Kafka, Redis, and Google Gemini AI**.
 
-- 🔐 JWT Authentication & OAuth2
-- 🤖 Google Gemini AI Integration
-- ☁️ Cloudinary Image Management
-- 👤 User • Merchant • Admin Modules
-- 🛒 Cart, Orders & Reviews
-- 🎯 Hero Banner Management
-- 📄 Swagger Documentation
-- 🐳 Docker Support
+Designed around a distributed microservices architecture for **Candidates, Recruiters, and Administrators**, with AI-powered resume analysis, ATS scoring, job matching, secure authentication, and event-driven workflows.
 
-🔗 **Repository:**  
-[AI-Powered Multi-Role E-Commerce Platform](https://github.com/PRAHLAD09-dev/springboot-react-ecommerce-project)
+**Tech:** `Java 21` `Spring Boot` `Spring Cloud` `React` `PostgreSQL` `Kafka` `Redis` `Gemini AI`
+
+🔗 **Repository:**  [View Source Code](https://github.com/PRAHLAD09-dev/ai-job-portal)
+
+🌐 **Live Application:**  [Open AI Job Portal](https://ai-job-portal-opal-iota.vercel.app)
 
 ---
 
-## 💼 AI-Powered Job Portal *(Coming Soon)*
+## AI-Powered Multi-Role E-Commerce Platform
 
-Currently building a production-ready recruitment platform featuring:
+A full-stack e-commerce platform built with **Spring Boot, React, PostgreSQL, and Google Gemini AI**.
 
-- AI Resume Analysis
-- Resume Score
-- AI Cover Letter Generator
-- Resume Upload
-- Recruiter Dashboard
-- Candidate Dashboard
-- Job Tracking
-- Spring Security & JWT
+Includes secure authentication, User/Merchant/Admin modules, AI-powered product generation, Cloudinary image management, Cart, Orders, Reviews, Email OTP, and Swagger/OpenAPI documentation.
+
+**Tech:** `Spring Boot` `React` `PostgreSQL` `Gemini AI` `Cloudinary` `Docker`
+
+🔗 **Repository:**  [View Source Code](https://github.com/PRAHLAD09-dev/springboot-react-ecommerce-project)
+
+🌐 **Live Application:**  [Open E-Commerce Platform](https://springboot-react-ecommerce-project-alpha.vercel.app/)
 
 ---
 
-# 📊 GitHub Analytics
+# Problem Solving
+
+I enjoy solving problems that require understanding **logic, performance, edge cases, architecture, and failure scenarios** rather than simply implementing the happy path.
+
+### Data Structures & Algorithms
+
+Regularly practicing:
+
+`Arrays` `Strings` `Hashing` `Two Pointers` `Sliding Window`  
+`Binary Search` `Linked Lists` `Stack` `Queue` `Trees` `Graphs` `Dynamic Programming`
+
+### Engineering Problem Solving
+
+- Breaking complex problems into smaller components
+- Analyzing time and space complexity
+- Identifying edge cases before implementation
+- Debugging unexpected application behavior
+- Designing scalable and maintainable APIs
+- Optimizing database queries and data access
+- Using caching to improve application performance
+- Designing asynchronous workflows with Kafka
+- Handling failures in distributed systems
+- Investigating service communication and deployment issues
+- Evaluating technical trade-offs before choosing an approach
+- Improving reliability, security, and maintainability
+
+---
+
+---
+
+# GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=PRAHLAD09-dev&theme=tokyonight&hide_border=true" width="70%"/>
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PRAHLAD09-dev&theme=tokyonight" width="95%"/>
+
+</div>
+
+---
+
+# Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PRAHLAD09-dev&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+
+</div>
+
+---
+
+# Current Focus
+
+I'm currently focused on becoming a stronger **Java backend and distributed systems engineer**.
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=PRAHLAD09-dev&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=PRAHLAD09-dev&theme=tokyonight&hide_border=true"/>
+
+`Java & Spring Boot` → `Microservices` → `System Design` → `Distributed Systems` → `Cloud & DevOps`
+
 </p>
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRAHLAD09-dev&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+### Currently Improving
+
+- Advanced Java & Spring Boot
+- Microservices Architecture
+- System Design & Scalability
+- Distributed Systems
+- Spring Security
+- SQL & Database Design
+- Docker & Cloud Deployment
+- CI/CD & DevOps
+- Automated Testing
+- Open Source Development
 
 ---
 
-# 📈 Contribution Graph
+# 🌐 Open Source
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=PRAHLAD09-dev&theme=tokyo-night&hide_border=true)](https://github.com/PRAHLAD09-dev)
+Interested in contributing to **Java, Spring Boot, backend infrastructure, and developer tooling** projects.
 
----
-
-# 🌱 Currently Learning
-
-- Microservices
-- Docker & Deployment
-- Advanced Spring Security
-- CI/CD
-- System Design
+I want to work with real-world codebases, learn production engineering practices, and contribute meaningful fixes and features.
 
 ---
 
-# 📫 Let's Connect
+# Open To Opportunities
 
-- 📧 **Email:** prahladbhakat05@gmail.com
-- 💼 **LinkedIn:** https://www.linkedin.com/in/prahlad-bhakat
-- 💻 **GitHub:** https://github.com/PRAHLAD09-dev
+I'm currently interested in:
+
+**Java Backend Developer • Software Engineer • Spring Boot Developer • Full Stack Java Developer**
+
+Especially interested in teams working on **scalable backend systems, distributed systems, AI-powered products, and developer-focused technology.**
+
+---
+
+# Let's Connect
+
+<div align="center">
+
+<a href="mailto:prahladbhakat05@gmail.com">
+<img src="https://img.shields.io/badge/Email-prahladbhakat05%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/prahlad-bhakat">
+<img src="https://img.shields.io/badge/LinkedIn-Prahlad%20Bhakat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/PRAHLAD09-dev">
+<img src="https://img.shields.io/badge/GitHub-PRAHLAD09--dev-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
